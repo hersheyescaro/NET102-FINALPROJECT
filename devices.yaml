@@ -1,0 +1,18 @@
+devices:
+  - name: R1
+    device_type: mikrotik_routeros
+    host: 192.168.56.2
+    username: admin
+    password: bubu
+
+  - name: R2
+    device_type: mikrotik_routeros
+    host: 192.168.56.3
+    username: admin
+    password: bubu
+
+  - name: SW1
+    device_type: mikrotik_routeros
+    host: 192.168.56.4
+    username: admin
+    password: bubu
